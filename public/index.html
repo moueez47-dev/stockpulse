@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockPulse | Stock Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+    <h1>Stock<span>Pulse</span></h1>
+    <div class="user-box">
+        <a href="pricing.html" class="nav-link">My Plan</a>
+        <span id="userName"></span>
+        <span id="userPlan" class="plan-badge"></span>
+        <button id="logoutBtn">Logout</button>
+    </div>
+</header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Market Overview</h2>
+            <p>Search a stock to view its latest market quote.</p>
+        </section>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="symbolInput"
+                placeholder="Enter stock symbol (e.g. AAPL)"
+                value="AAPL"
+            >
+            <button id="searchBtn">Search Stock</button>
+            <button id="watchBtn">+ Watchlist</button>
+        </section>
+
+        <p id="status">Ready to search.</p>
+
+        <section class="stock-card">
+            <div class="stock-heading">
+                <div>
+                    <p class="muted">Stock Symbol</p>
+                    <h2 id="stockSymbol">AAPL</h2>
+                </div>
+                <span id="marketStatus">Stock Quote</span>
+            </div>
+
+            <div class="price-section">
+                <h1 id="currentPrice">--</h1>
+                <p id="priceChange">Waiting for data...</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <p>Day High</p>
+                    <h3 id="dayHigh">--</h3>
+                </div>
+
+                <div class="stat">
+                    <p>Day Low</p>
+                    <h3 id="dayLow">--</h3>
+                </div>
+
+                <div class="stat">
+                    <p>Opening Price</p>
+                    <h3 id="openPrice">--</h3>
+                </div>
+
+                <div class="stat">
+                    <p>Previous Close</p>
+                    <h3 id="previousClose">--</h3>
+                </div>
+            </div>
+        </section>
+        <section class="watchlist-section">
+    <div class="watchlist-head">
+        <h2>My Watchlist</h2>
+        <span id="watchCount" class="muted"></span>
+    </div>
+    <p id="watchMessage"></p>
+    <div id="watchlist"></div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>StockPulse © 2026 | Powered by Finnhub API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

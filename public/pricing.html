@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockPulse | Pricing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>Stock<span>Pulse</span></h1>
+        <div class="user-box">
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <span id="userPlan" class="plan-badge"></span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Choose your plan</h2>
+            <p>Start free, upgrade anytime. (Demo: no real payment is taken.)</p>
+        </section>
+
+        <p id="planMessage"></p>
+
+        <section class="pricing-grid">
+            <div class="price-card" id="freeCard">
+                <h3>Free</h3>
+                <h1>$0<span>/month</span></h1>
+                <ul>
+                    <li>Live stock quotes</li>
+                    <li>Watchlist up to 3 stocks</li>
+                    <li>Account and dashboard</li>
+                </ul>
+                <button id="freeBtn">Choose Free</button>
+            </div>
+
+            <div class="price-card featured" id="proCard">
+                <h3>Pro</h3>
+                <h1>$9<span>/month</span></h1>
+                <ul>
+                    <li>Live stock quotes</li>
+                    <li>Unlimited watchlist stocks</li>
+                    <li>Priority features</li>
+                </ul>
+                <button id="proBtn">Upgrade to Pro</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="pricing.js"></script>
+</body>
+</html>
